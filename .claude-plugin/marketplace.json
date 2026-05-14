@@ -1,0 +1,20 @@
+{
+  "name": "limlock-skill",
+  "owner": {
+    "name": "Limlock",
+    "email": "dylan@limlock.com"
+  },
+  "metadata": {
+    "description": "Coordinate group golf rounds in Ontario via the Limlock coordination protocol.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "limlock",
+      "description": "Coordinate a group golf round in Ontario. Wraps Limlock's coordination protocol — create intent, submit constraints, resolve options, vote, booking handoff.",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/limlock"]
+    }
+  ]
+}
