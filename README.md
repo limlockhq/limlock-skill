@@ -60,6 +60,8 @@ MIT. See `LICENSE`.
 - Web: https://limlock.com
 - Spec: https://limlock.com/spec
 - Governance: https://limlock.com/governance
+- Privacy: https://limlock.com/privacy
+- Terms: https://limlock.com/terms
 - A2A agent card: https://limlock.com/.well-known/agent-card.json
 - MCP server: https://www.npmjs.com/package/@limlock/mcp
 - ChatGPT: https://chatgpt.com/g/g-6a04974604f4819190805c77e6031661-limlock
